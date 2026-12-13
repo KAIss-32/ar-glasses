@@ -22,15 +22,9 @@
 
 ## 演示效果
 
-> 将从设计文档或 PPT 导出的演示图片放入 `docs/images/` 目录后，取消下方注释即可在仓库主页直接渲染：
-
-## 演示效果
-
 ### 1. 硬件实物与光路设计
 ![AR智能眼镜实物与显示效果](docs/images/01_hardware_and_design/01_ar_glasses_overview.png)
 ![AR显示光路设计](docs/images/01_hardware_and_design/04_ar_optical_path_design.jpg)
-![多光电订单夹挂载实拍](docs/images/01_hardware_and_design/05_order_clips_on_bags.png)
-![订单夹原理图与PCB布线](docs/images/01_hardware_and_design/06_order_clip_schematic_pcb.png)
 
 ### 2. 同色光定位原理与通信流程
 ![同色光技术定位原理](docs/images/02_principles_and_architecture/08_same_color_positioning_principle.png)
@@ -38,8 +32,6 @@
 
 ### 3. 功能实测与棱镜显示效果
 ![同色光镜片视角实拍（暗标锁定）](docs/images/03_demos_and_software/13_same_color_lens_real_test.png)
-![手机APP与棱镜导航演示](docs/images/03_demos_and_software/14_app_and_prism_navigation.png)
-![三方向导航箭头棱镜实拍](docs/images/03_demos_and_software/15_navigation_arrows_3dir.png)
 
 ## 硬件引脚与外设配置（已核对源码）
 
