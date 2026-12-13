@@ -110,5 +110,11 @@ Smart-Delivery-AR-System/
 │       └── main/
 │           ├── CMakeLists.txt
 │           └── main.c
-└── experimental/
-    └── ar_glasses_gui/                # [实验分支] ST7789 + GUI Guider 模块化重构版
+├── experimental/
+│    └── ar_glasses_gui/                # [实验分支] ST7789 + GUI Guider 模块化重构版
+│
+└── mobile_app/                         
+     ├── MAP.aia                        # [手机APP] MIT APP Inventor 开发
+     ├── MAP.apk
+     └── README.md         
+                     
