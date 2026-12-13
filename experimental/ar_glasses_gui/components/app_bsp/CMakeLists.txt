@@ -1,0 +1,1 @@
+idf_component_register(SRCS "app_bsp.c" INCLUDE_DIRS "." PRIV_REQUIRES lvgl ui_bsp)

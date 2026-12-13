@@ -1,0 +1,22 @@
+# ESP-IDF build artifacts
+build/
+sdkconfig
+sdkconfig.old
+managed_components/
+dependencies.lock
+
+# CMake & Compiler outputs
+CMakeFiles/
+CMakeCache.txt
+*.o
+*.a
+*.bin
+*.elf
+*.map
+
+# IDE & OS files
+.vscode/.browse.c_cpp.db*
+.vscode/ipch/
+.cache/
+.DS_Store
+Thumbs.db
